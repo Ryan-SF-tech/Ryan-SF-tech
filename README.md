@@ -19,6 +19,8 @@ Sou **desenvolvedor full stack** (Java/Spring Boot no backend, Angular no fronte
 
 **[Armazém: Sistema de Gestão de Estoque e Oficina](https://github.com/Ryan-SF-tech/sistema-estoque)**: sistema web para autopeças e oficinas, com estoque, balcão de vendas, ordens de serviço e relatórios. Spring Boot + Angular + PostgreSQL + Docker, autenticação JWT com perfis de acesso e testes automatizados.
 
+**[API de Estados e Cidades](https://github.com/Ryan-SF-tech/api-estados-cidades)**: API REST em Java 21 + Spring Boot com os estados e cidades do Brasil: filtros, paginação, CRUD com regras de negócio, erros padronizados, Swagger e testes unitários e de integração.
+
 **[SoundPulse: Web Music Player](https://github.com/Ryan-SF-tech/soundpulse-player)** · [▶️ testar online](https://ryan-sf-tech.github.io/soundpulse-player/): player de música em HTML, CSS e JavaScript puro, com busca na API do iTunes, favoritos, tema claro/escuro e controles de mídia do sistema.
 
 ### 📫 Contato
